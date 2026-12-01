@@ -26,7 +26,7 @@ Project-specific coding rules are maintained in:
 - Names should be descriptive and indicate the site or functionality
 - Use Title Case for readability
 
-## When Adding New User Styles
+## When adding new user styles
 
 1. Create the file in `src/` with `.user.css` extension
 2. Add Stylus metadata with proper @match patterns
